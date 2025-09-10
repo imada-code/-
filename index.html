@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【詳細版】はじめの一歩！包括的性教育</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans JP', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 350px;
+            max-height: 50vh;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 450px;
+            }
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #0077B6, #0096C7, #48CAE4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .nav-link-active {
+            color: #0077B6 !important;
+            border-bottom: 2px solid #0077B6;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <header class="text-center py-12 px-4 bg-white shadow-lg">
+        <h1 class="text-4xl md:text-6xl font-black gradient-text mb-2">はじめの一歩！包括的性教育</h1>
+        <p class="max-w-3xl mx-auto text-lg text-gray-600">自分と相手を尊重し、健やかな人生を送るために。世界標準の「包括的性教育」の基本を、深く学んでみよう。</p>
+    </header>
+
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm shadow-md">
+        <ul class="container mx-auto flex justify-center items-center p-2 space-x-4 md:space-x-8 text-sm md:text-base overflow-x-auto whitespace-nowrap">
+            <li><a href="#why-cse" class="nav-link font-semibold text-gray-600 hover:text-[#0077B6] transition-colors duration-300 p-2">なぜ必要？</a></li>
+            <li><a href="#what-is-cse" class="nav-link font-semibold text-gray-600 hover:text-[#0077B6] transition-colors duration-300 p-2">CSEとは？</a></li>
+            <li><a href="#guidance" class="nav-link font-semibold text-gray-600 hover:text-[#0077B6] transition-colors duration-300 p-2">国際ガイダンス</a></li>
+        </ul>
+    </nav>
+
+    <main class="container mx-auto p-4 md:p-8">
+
+        <section id="why-cse" class="mb-16 pt-16 -mt-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-8 text-[#0077B6]"><span class="text-5xl">❓</span> なぜ今、日本で包括的性教育が必要なのか？</h2>
+            <p class="text-center max-w-4xl mx-auto text-gray-700 mb-12">日本の学校教育における性教育は、長い間、子どもたちが本当に必要とする情報を十分に提供できていませんでした。その背景と、それによって起きている課題を見ていきましょう。</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                <div class="bg-white p-6 rounded-xl shadow-lg border-l-4 border-[#0096C7]">
+                    <h3 class="font-bold text-xl mb-2 text-[#0096C7]">背景：国の「はどめ規定」</h3>
+                    <p>現在の学習指導要領には、「妊娠の経過は取り扱わない」といった記述があります。これは「はどめ規定」と呼ばれ、性交や避妊といった、自分やパートナーの体を守るために不可欠な情報が教えられていない大きな原因となっています。</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg border-l-4 border-[#00B4D8]">
+                    <h3 class="font-bold text-xl mb-2 text-[#00B4D8]">課題①：知識不足が招くリスク</h3>
+                    <p>信頼できる情報源から学べないため、若者たちはインターネットや友人同士の不確かな情報に頼りがちです。その結果、予期せぬ妊娠、性感染症、性暴力などのリスクに直面しやすくなっています。</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg border-l-4 border-[#48CAE4]">
+                    <h3 class="font-bold text-xl mb-2 text-[#48CAE4]">課題②：相談できずに深まる孤立</h3>
+                    <p>「性について話すのは恥ずかしい」という社会の雰囲気から、多くの子どもが悩みを一人で抱え込み、誰にも相談できずにいます。これが心身の健康を損なう原因にもなります。</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg border-l-4 border-[#90E0EF]">
+                    <h3 class="font-bold text-xl mb-2 text-[#90E0EF]">課題③：大人による性加害の深刻さ</h3>
+                    <p>日本では性的同意年齢が低いことに加え、教員など信頼すべき大人からの性暴力・性加害も後を絶ちません。子どもたちが「NO」と言い、自分の権利を守るための教育が急務です。</p>
+                </div>
+            </div>
+
+            <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg">
+                <h3 class="font-bold text-2xl text-center mb-4 text-[#0077B6]">データで見る課題：15歳未満の人工妊娠中絶率</h3>
+                <p class="text-center text-gray-600 mb-6 max-w-3xl mx-auto">日本の性教育の遅れがもたらす深刻な結果の一つが、15歳未満の人工妊娠中絶率の高さです。以下のグラフは、包括的性教育が進んでいる他の先進国と比較した模式図であり、日本の状況が際立っていることを示しています。</p>
+                <div class="chart-container">
+                    <canvas id="abortionRateChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <section id="what-is-cse" class="mb-16 pt-16 -mt-16 bg-white p-8 rounded-xl shadow-lg">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-8 text-[#0077B6]"><span class="text-5xl">🌱</span> 包括的性教育（CSE）とは何か？</h2>
+            <p class="text-center max-w-4xl mx-auto text-gray-700 mb-12">包括的性教育（Comprehensive Sexuality Education）は、「危険だからダメ」と教えるだけの性教育ではありません。子ども・若者がセクシュアリティについてポジティブに学び、自分らしい人生を築くための力を育む、より広く、深いアプローチです。その主な特徴を見ていきましょう。</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-blue-50 p-6 rounded-lg border border-blue-200">
+                    <h4 class="font-bold text-lg mb-2 text-[#0077B6]">包括的（広い視点）</h4>
+                    <p class="text-sm">体の仕組みだけでなく、心の発達、人間関係、ジェンダー、人権、多様性など、セクシュアリティに関わる幅広いテーマを扱います。</p>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-lg border border-blue-200">
+                    <h4 class="font-bold text-lg mb-2 text-[#0077B6]">人権が土台</h4>
+                    <p class="text-sm">すべての人が生まれながらに持つ「自分らしく、健康で、安全に生きる権利」を土台としています。性のあり方について、誰もが尊重されるべきだと考えます。</p>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-lg border border-blue-200">
+                    <h4 class="font-bold text-lg mb-2 text-[#0077B6]">科学的根拠に基づく</h4>
+                    <p class="text-sm">「こうあるべきだ」という価値観の押し付けではなく、最新の科学的データや研究結果に基づいた、正確で客観的な情報を伝えます。</p>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-lg border border-blue-200">
+                    <h4 class="font-bold text-lg mb-2 text-[#0077B6]">年齢に応じた学び</h4>
+                    <p class="text-sm">幼児期から青年期まで、発達段階に応じて学ぶ内容が体系的にデザインされています。同じテーマを繰り返し学ぶ「スパイラル（らせん）状」のカリキュラムが特徴です。</p>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-lg border border-blue-200">
+                    <h4 class="font-bold text-lg mb-2 text-[#0077B6]">ジェンダー平等を重視</h4>
+                    <p class="text-sm">「男だから」「女だから」といった固定観念や、性別による不平等をなくし、誰もが性別によって生き方を制限されない社会を目指します。</p>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-lg border border-blue-200">
+                    <h4 class="font-bold text-lg mb-2 text-[#0077B6]">スキルと態度の育成</h4>
+                    <p class="text-sm">知識だけでなく、コミュニケーション能力、意思決定能力、相手を尊重する態度など、実生活で役立つスキルや価値観を育むことを重視します。</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="guidance" class="pt-16 -mt-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-8 text-[#0077B6]"><span class="text-5xl">🌍</span> 世界のものさし：国際セクシュアリティ教育ガイダンス</h2>
+            <p class="text-center max-w-4xl mx-auto text-gray-700 mb-12">包括的性教育を世界中で進めるために、国連の専門機関が中心となって作成した「手引き書」があります。これが、私たちの学ぶべき内容の土台となります。</p>
+
+            <div class="bg-white p-8 rounded-xl shadow-lg max-w-5xl mx-auto">
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="md:col-span-2">
+                        <h3 class="font-bold text-2xl mb-4 text-gray-800">国際セクシュアリティ教育ガイダンスとは？</h3>
+                        <p class="mb-4">ユネスコ（UNESCO）やWHO（世界保健機関）などの国連機関が、世界中の研究や実践例をもとに作成した、質の高い性教育のための国際的な指針です。</p>
+                        
+                        <div class="mt-6">
+                            <h4 class="font-semibold text-lg text-[#0077B6] mb-2">目的：質の高い教育プログラムの設計図</h4>
+                            <p class="text-gray-600">このガイダンスは、世界中の子どもたちが、科学的根拠に基づいた正確な知識とスキルを身につけられるように、教育プログラムを作る際の「設計図」や「お手本」となることを目的としています。</p>
+                        </div>
+                        
+                        <div class="mt-6">
+                            <h4 class="font-semibold text-lg text-[#0077B6] mb-2">使い方：各国の状況に合わせた「フレームワーク」</h4>
+                            <p class="text-gray-600">これは世界共通の「教科書」ではありません。むしろ、各国の文化や社会の状況に合わせて、教育内容を適切に組み立てるための「考え方の枠組み（フレームワーク）」です。年齢ごとに「何を」「どのように」教えるべきかという具体的な学習目標が示されており、それをもとに各国が自分たちの教育をデザインします。</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-center">
+                        <div class="text-center text-gray-200 text-9xl">
+                            📖
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <footer class="text-center p-6 bg-gray-800 text-white mt-12">
+        <p>このインフォグラフィックは、日本財団「包括的性教育の推進に関する提言書」およびユネスコ「国際セクシュアリティ教育ガイダンス」を基に作成されました。</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const wrapLabel = (label, maxLength = 16) => {
+                if (label.length <= maxLength) { return label; }
+                const words = label.split(' ');
+                const lines = [];
+                let currentLine = '';
+                for (const word of words) {
+                    if ((currentLine + ' ' + word).trim().length > maxLength) {
+                        lines.push(currentLine.trim());
+                        currentLine = word;
+                    } else {
+                        currentLine = (currentLine + ' ' + word).trim();
+                    }
+                }
+                if (currentLine) { lines.push(currentLine.trim()); }
+                return lines;
+            };
+
+            const ctx = document.getElementById('abortionRateChart').getContext('2d');
+            const abortionRateChart = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: ['日本', 'イギリス', 'アメリカ', 'ドイツ', 'オランダ'],
+                    datasets: [{
+                        label: '15歳未満の人口1,000人あたりの人工妊娠中絶件数（模式図）',
+                        data: [1.2, 1.0, 0.9, 0.4, 0.3],
+                        backgroundColor: ['#0077B6', '#0096C7', '#00B4D8', '#48CAE4', '#90E0EF'],
+                        borderColor: ['#0077B6', '#0096C7', '#00B4D8', '#48CAE4', '#90E0EF'],
+                        borderWidth: 1
+                    }]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        x: {
+                            beginAtZero: true,
+                            title: { display: true, text: '件数（人口1,000人あたり）' }
+                        }
+                    },
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            callbacks: {
+                                title: function(tooltipItems) {
+                                    const item = tooltipItems[0];
+                                    let label = item.chart.data.labels[item.dataIndex];
+                                    if (Array.isArray(label)) { return label.join(' '); } 
+                                    else { return label; }
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.nav-link');
+            const observerOptions = { root: null, rootMargin: '0px', threshold: 0.4 };
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        navLinks.forEach(link => {
+                            link.classList.remove('nav-link-active');
+                            if (link.getAttribute('href').substring(1) === entry.target.id) {
+                                link.classList.add('nav-link-active');
+                            }
+                        });
+                    }
+                });
+            }, observerOptions);
+            sections.forEach(section => { observer.observe(section); });
+        });
+    </script>
+</body>
+</html>
+
